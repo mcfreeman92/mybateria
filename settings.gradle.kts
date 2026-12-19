@@ -14,4 +14,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "myBateria"
-include(":app", ":protocol")
+include(":app", ":protocol", ":tv")

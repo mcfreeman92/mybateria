@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">myBateria TV</string>
+
+    <!-- Problems and states -->
+    <string name="state_no_bluetooth_title">Este dispositivo no tiene Bluetooth</string>
+    <string name="state_no_bluetooth_hint">No se puede leer la batería sin Bluetooth LE.</string>
+    <string name="state_bt_off_title">Bluetooth apagado</string>
+    <string name="state_bt_off_hint">Enciéndelo en los ajustes del sistema y vuelve a esta pantalla.</string>
+    <string name="state_permission_title">Falta el permiso de Bluetooth</string>
+    <string name="state_permission_hint">Se necesita para buscar y leer la batería.</string>
+    <string name="action_grant">Conceder permiso</string>
+
+    <string name="choose_title">Elige tu batería</string>
+    <string name="choose_scanning">Buscando baterías cercanas…</string>
+    <string name="choose_empty">No se encontró ninguna batería. Acércala a la tele y busca de nuevo.</string>
+    <string name="action_scan">Buscar de nuevo</string>
+
+    <string name="offline_title">Sin conexión con %1$s</string>
+    <string name="offline_hint">Reintentando automáticamente…</string>
+    <string name="action_choose_other">Elegir otra batería</string>
+
+    <string name="nodata_title">Sin datos</string>
+    <string name="nodata_hint">Conectado a %1$s, esperando la respuesta de la batería…</string>
+
+    <string name="error_prefix">Error: %1$s</string>
+
+    <!-- Dashboard -->
+    <string name="rt_time_charge">Carga estimada</string>
+    <string name="rt_time_discharge">Descarga estimada</string>
+    <string name="rt_time_idle">En reposo</string>
+    <string name="rt_charging">Cargando</string>
+    <string name="rt_discharging">Descargando</string>
+    <string name="rt_chg_mos">MOS carga</string>
+    <string name="rt_dis_mos">MOS descarga</string>
+    <string name="rt_balance">Balanceo</string>
+    <string name="rt_protection">Protección</string>
+    <string name="rt_on">ON</string>
+    <string name="rt_off">OFF</string>
+    <string name="rt_voltage">Voltaje</string>
+    <string name="rt_current">Corriente</string>
+    <string name="rt_power">Potencia</string>
+    <string name="rt_energy">Energía</string>
+    <string name="rt_capacity">Capacidad</string>
+    <string name="rt_cycles">Ciclos</string>
+    <string name="rt_vol_high">Celda máx.</string>
+    <string name="rt_vol_low">Celda mín.</string>
+    <string name="rt_vol_diff">Diferencia</string>
+    <string name="rt_vol_avg">Celda prom.</string>
+    <string name="rt_temperatures">Temperaturas</string>
+    <string name="rt_cells">Voltaje por celda</string>
+
+    <!-- Protections -->
+    <string name="prot_cell_over_voltage">Sobrevoltaje de celda</string>
+    <string name="prot_cell_under_voltage">Bajo voltaje de celda</string>
+    <string name="prot_pack_over_voltage">Sobrevoltaje del paquete</string>
+    <string name="prot_pack_under_voltage">Bajo voltaje del paquete</string>
+    <string name="prot_charge_over_temperature">Sobretemperatura en carga</string>
+    <string name="prot_charge_under_temperature">Baja temperatura en carga</string>
+    <string name="prot_discharge_over_temperature">Sobretemperatura en descarga</string>
+    <string name="prot_discharge_under_temperature">Baja temperatura en descarga</string>
+    <string name="prot_charge_over_current">Sobrecorriente en carga</string>
+    <string name="prot_discharge_over_current">Sobrecorriente en descarga</string>
+    <string name="prot_short_circuit">Cortocircuito</string>
+    <string name="prot_front_end_ic_error">Error del IC de monitoreo</string>
+    <string name="prot_mos_software_lock">MOS bloqueado por software</string>
+</resources>
